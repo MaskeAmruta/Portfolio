@@ -1,0 +1,146 @@
+/* ===== ABOUT SECTION ===== */
+
+.about {
+  padding: 30px 10px;
+  background: linear-gradient(to bottom, #0f172a, #1e293b);
+  color: white;
+}
+
+/* Title */
+.about-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.about-title h2 {
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.about-title span {
+  color: #22d3ee;
+}
+
+.underline {
+  width: 90px;
+  height: 4px;
+  background: #22d3ee;
+  margin: 15px auto 0;
+  border-radius: 20px;
+}
+
+/* Layout */
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  justify-content: center;
+}
+
+/* Image Section */
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  height: 400px;
+  border-radius: 15px;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Glow Effect */
+.image-glow {
+  position: absolute;
+  inset: -5px;
+  background: linear-gradient(45deg, #22d3ee, #3b82f6);
+  border-radius: 18px;
+  filter: blur(20px);
+  opacity: 0.4;
+  transition: 0.4s ease;
+}
+
+.about-image:hover .image-glow {
+  opacity: 0.7;
+}
+
+/* Cards */
+.about-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.about-card {
+  display: flex;
+  gap: 20px;
+  padding: 25px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  transition: 0.3s ease;
+}
+
+.about-card:hover {
+  transform: scale(1.05);
+}
+
+.about-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.about-card p {
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+/* Icons */
+.icon {
+  font-size: 28px;
+  margin-top: 5px;
+}
+
+.cyan {
+  color: #22d3ee;
+}
+
+.blue {
+  color: #3b82f6;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 992px) {
+  .about {
+    padding: 100px 40px;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-image img {
+    height: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 80px 20px;
+  }
+
+  .about-title h2 {
+    font-size: 36px;
+  }
+
+  .about-card {
+    flex-direction: column;
+  }
+}

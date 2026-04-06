@@ -1,0 +1,167 @@
+.aboutNav-section{
+  min-height: 100dvb;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  padding: 100px 200px;
+}
+.aboutNav-text{
+  font-size: 18px;
+}
+strong{
+  font-size: 22px;
+   color: #465697;
+}
+.aboutNav-card{
+  padding: 40px 50px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: center;
+  flex-direction: column;
+  border:1px solid gray;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(16, 16, 16, 0.986);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.aboutNav-card .aboutNav-title{
+margin-top: 10px;
+font-size: 40px;
+font-weight: bold;
+text-align: center;
+}
+.aboutNav-card .aboutNavSkills-container{
+  
+  position: relative;
+  display:flex;
+  justify-content: space-between;
+  gap: 70px;
+}
+.aboutNav-card .aboutNavSkills-container .aboutNavSkills-box {
+  width: 300px;
+  border: 1px solid blue;
+  background-color: rgb(242, 244, 246);
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 30px 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.753);
+  border-radius: 10px;
+  opacity: 0.4;
+  transition: 0.4s ease;
+  cursor: pointer;
+
+}
+.aboutNav-card .aboutNavSkills-container .aboutNavSkills-box:hover{
+  transform: scale(1.05);   
+}
+
+.icon-list {
+  list-style: none;
+  padding: 0;
+}
+
+.icon-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.icon {
+  color: #223aee;
+}
+
+.expNav-table{
+  margin-top: 30px;
+}
+.expNav-table th{
+  font-size:20px ;
+  background-color: #5066bd8c;
+}
+.expNav-table th, tr, td{
+  font-weight: bold;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid blue;
+}
+
+/* ============================= */
+/* 📱 TABLET (<= 992px) */
+/* ============================= */
+@media (max-width: 992px) {
+
+  .aboutNav-section {
+    padding: 80px 80px;
+  }
+
+  .aboutNav-card {
+    padding: 30px;
+  }
+
+  .aboutNav-card .aboutNavSkills-container {
+    gap: 40px;
+  }
+
+  .aboutNav-card .aboutNavSkills-container .aboutNavSkills-box {
+    width: 250px;
+    font-size: 18px;
+  }
+}
+
+/* ============================= */
+/* 📱 MOBILE (<= 768px) */
+/* ============================= */
+@media (max-width: 768px) {
+
+  .aboutNav-section {
+    padding: 60px 20px; /* 🔥 FIX: reduce side spacing */
+  }
+
+  .aboutNav-card {
+    padding: 20px;
+  }
+
+  .aboutNav-card .aboutNav-title {
+    font-size: 28px;
+  }
+
+  .aboutNav-text {
+    font-size: 15px;
+    text-align: justify;
+  }
+
+  /* 🔥 STACK layout instead of side-by-side */
+  .aboutNav-card .aboutNavSkills-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .aboutNav-card .aboutNavSkills-container .aboutNavSkills-box {
+    width: 100%;  /* 🔥 FULL WIDTH */
+    max-width: 400px;
+    padding: 20px;
+  }
+}
+
+/* ============================= */
+/* 📲 SMALL MOBILE (<= 480px) */
+/* ============================= */
+@media (max-width: 480px) {
+
+  .aboutNav-section {
+    padding: 50px 15px;
+  }
+
+  .aboutNav-card .aboutNav-title {
+    font-size: 24px;
+  }
+
+  .aboutNav-text {
+    font-size: 14px;
+  }
+
+  strong {
+    font-size: 18px;
+  }
+}

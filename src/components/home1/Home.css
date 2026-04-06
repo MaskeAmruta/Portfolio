@@ -1,0 +1,134 @@
+/* ===== HOME SECTION ===== */
+
+.home {
+  background: linear-gradient(to bottom, #0f172a, #1e293b);
+  min-height: 85vh;   /* reduce height */
+  padding: 50px 100px  ; /* reduce vertical spacing */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+/* LEFT SIDE */
+.home-left {
+  width: 60%;
+}
+
+.home-left h1 {
+  font-size: 56px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.home-left h1 span {
+  color: #465697;
+}
+
+.home-left p {
+  margin-top: 25px;
+  font-size: 20px;
+  color: #d1d5db;
+  max-width: 500px;
+}
+
+.home-left button {
+  margin-top: 35px;
+  background-color: #465697;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 40px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(70, 86, 151, 0.4);
+}
+
+.home-left button:hover {
+  background-color: #3b4d88;
+  transform: scale(1.05);
+}
+
+/* RIGHT SIDE */
+.home-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.home-right img {
+  width: 280px;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
+}
+
+/* Typing Effect */
+.typing {
+  margin-top: 15px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #22d3ee;
+  min-height: 40px;
+}
+
+/* Blinking cursor effect */
+.typing::after {
+  content: "|";
+  margin-left: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 992px) {
+  .home {
+    padding: 120px 40px;
+  }
+
+  .home-left h1 {
+    font-size: 44px;
+  }
+
+  .home-right img {
+    width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 120px 25px;
+  }
+
+  .home-left,
+  .home-right {
+    width: 100%;
+  }
+
+  .home-left h1 {
+    font-size: 36px;
+  }
+
+  .home-left p {
+    font-size: 18px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-right {
+    margin-bottom: 40px;
+  }
+
+  .home-right img {
+    width: 240px;
+  }
+}
